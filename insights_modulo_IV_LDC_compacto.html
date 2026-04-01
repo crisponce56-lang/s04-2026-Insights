@@ -1,0 +1,136 @@
+
+<style>
+  .wrap { padding: 1rem 0; font-family: var(--font-sans); }
+  .hdr { background: #1E1A5E; border-radius: var(--border-radius-lg); padding: 20px 24px; margin-bottom: 1rem; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .hdr-logo { display: flex; align-items: center; gap: 10px; }
+  .logo-shape { width: 32px; height: 32px; flex-shrink: 0; }
+  .hdr-title { color: #fff; font-size: 15px; font-weight: 500; line-height: 1.3; }
+  .hdr-sub { color: rgba(255,255,255,0.45); font-size: 12px; margin-top: 3px; }
+  .hdr-badge { background: rgba(232,67,45,0.25); color: #FF8A76; font-size: 11px; font-weight: 500; letter-spacing: 1px; padding: 4px 12px; border-radius: 20px; white-space: nowrap; flex-shrink: 0; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; }
+  .card { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); overflow: hidden; }
+  .card-top { height: 3px; }
+  .card-top.red { background: #E8432D; }
+  .card-top.navy { background: #1E1A5E; }
+  .card-body { padding: 14px 16px 10px; }
+  .card-num { font-size: 11px; font-weight: 500; letter-spacing: 1.5px; margin-bottom: 5px; }
+  .card-num.red { color: #E8432D; }
+  .card-num.navy { color: #1E1A5E; }
+  @media (prefers-color-scheme: dark) { .card-num.navy { color: #9B97E0; } }
+  .card-title { font-size: 13px; font-weight: 500; color: var(--color-text-primary); line-height: 1.4; margin-bottom: 6px; }
+  .card-desc { font-size: 12px; color: var(--color-text-secondary); line-height: 1.6; margin-bottom: 10px; }
+  .prac { background: var(--color-background-secondary); border-radius: var(--border-radius-md); border-left: 2px solid var(--color-border-tertiary); padding: 9px 12px; margin: 0 -1px; }
+  .prac.red { border-left-color: #E8432D; border-radius: 0; }
+  .prac.navy { border-left-color: #1E1A5E; border-radius: 0; }
+  .prac-lbl { font-size: 10px; font-weight: 500; letter-spacing: 1.5px; color: var(--color-text-tertiary); margin-bottom: 4px; text-transform: uppercase; }
+  .prac-txt { font-size: 12px; color: var(--color-text-primary); line-height: 1.55; }
+  .foot { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 1rem; }
+  .foot-line { height: 1px; flex: 1; background: var(--color-border-tertiary); }
+  .foot-txt { font-size: 11px; color: var(--color-text-tertiary); white-space: nowrap; }
+  @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } .hdr { flex-direction: column; align-items: flex-start; } }
+</style>
+
+<div class="wrap">
+  <div class="hdr">
+    <div class="hdr-logo">
+      <svg class="logo-shape" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M10 8C10 5.79 11.79 4 14 4H18C20.21 4 22 5.79 22 8V12C22 14.21 20.21 16 18 16H14C11.79 16 10 14.21 10 12V8Z" fill="#E8432D"/>
+        <path d="M18 18C18 15.79 19.79 14 22 14H26C28.21 14 30 15.79 30 18V22C30 24.21 28.21 26 26 26H22C19.79 26 18 24.21 18 22V18Z" fill="#E8432D"/>
+        <path d="M10 24C10 21.79 11.79 20 14 20H18C20.21 20 22 21.79 22 24V28C22 30.21 20.21 32 18 32H14C11.79 32 10 30.21 10 28V24Z" fill="#E8432D" opacity="0.5"/>
+      </svg>
+      <div>
+        <div class="hdr-title">Insights Módulo IV — LDC: Negociación Colaborativa</div>
+        <div class="hdr-sub">Síntesis ejecutiva · 6 hallazgos del taller</div>
+      </div>
+    </div>
+    <div class="hdr-badge">Liderazgo Consciente</div>
+  </div>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="card-top red"></div>
+      <div class="card-body">
+        <div class="card-num red">01 — Marco mental</div>
+        <div class="card-title">De posiciones a intereses</div>
+        <div class="card-desc">El equipo incorporó la lógica central del módulo: negociar desde intereses y buscar beneficio mutuo, dejando atrás la negociación posicional.</div>
+      </div>
+      <div class="prac red">
+        <div class="prac-lbl">Práctica futura</div>
+        <div class="prac-txt">Ficha de 1 página al inicio de toda negociación: posición declarada, interés real, riesgos y variables negociables.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-top navy"></div>
+      <div class="card-body">
+        <div class="card-num navy">02 — Relación y problema</div>
+        <div class="card-title">Duro con el problema, suave con la persona</div>
+        <div class="card-desc">Las reflexiones muestran apropiación clara de este principio y la necesidad de escuchar y comprender mejor a la otra parte antes de responder.</div>
+      </div>
+      <div class="prac navy">
+        <div class="prac-lbl">Práctica futura</div>
+        <div class="prac-txt">En conversaciones complejas, separar explícitamente los hechos del juicio sobre las personas involucradas.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-top navy"></div>
+      <div class="card-body">
+        <div class="card-num navy">03 — Estilo de negociación</div>
+        <div class="card-title">Perfil transaccional aún predominante</div>
+        <div class="card-desc">La medición muestra buena base y preparación aceptable, pero el equipo tiende más a intercambiar concesiones que a ampliar valor en conjunto.</div>
+      </div>
+      <div class="prac navy">
+        <div class="prac-lbl">Práctica futura</div>
+        <div class="prac-txt">Toda negociación debe llegar con al menos tres variables de valor, no solo con una petición.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-top red"></div>
+      <div class="card-body">
+        <div class="card-num red">04 — Brecha principal</div>
+        <div class="card-title">Negociar desde posiciones bloquea el acuerdo</div>
+        <div class="card-desc">Cuando la conversación se ancla en posiciones, se cierra la exploración de intereses reales. Esta lógica apareció de forma recurrente en las reflexiones del grupo.</div>
+      </div>
+      <div class="prac red">
+        <div class="prac-lbl">Práctica futura</div>
+        <div class="prac-txt">Antes de negociar: ¿qué pido? ¿qué necesito realmente? ¿qué riesgo busco evitar?</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-top red"></div>
+      <div class="card-body">
+        <div class="card-num red">05 — Desarrollo prioritario</div>
+        <div class="card-title">El conflicto todavía se evita o se aborda tarde</div>
+        <div class="card-desc">Las conversaciones difíciles siguen generando incomodidad en el equipo. Tendencia a diferirlas en lugar de abordarlas con estructura y propósito claro.</div>
+      </div>
+      <div class="prac red">
+        <div class="prac-lbl">Práctica futura</div>
+        <div class="prac-txt">Guía de 6 pasos: abrir con propósito · hechos · impacto · perspectiva · validar · avanzar hacia soluciones.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-top navy"></div>
+      <div class="card-body">
+        <div class="card-num navy">06 — Visión estratégica</div>
+        <div class="card-title">Negociación conectada con la ejecución</div>
+        <div class="card-desc">Varias reflexiones vinculan la negociación con objetivos de empresa, propuesta de valor y efectividad operativa — no solo con el concepto técnico.</div>
+      </div>
+      <div class="prac navy">
+        <div class="prac-lbl">Práctica futura</div>
+        <div class="prac-txt">Cierre obligatorio: "¿Este acuerdo mejora la ejecución y protege la propuesta de valor?"</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="foot">
+    <div class="foot-line"></div>
+    <div class="foot-txt">CRESIO · Módulo IV · Negociación Colaborativa</div>
+    <div class="foot-line"></div>
+  </div>
+</div>
